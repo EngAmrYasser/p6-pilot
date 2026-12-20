@@ -1,0 +1,2 @@
+# Ship every file exactly as built: no line-ending conversion, no Git LFS.
+* -text

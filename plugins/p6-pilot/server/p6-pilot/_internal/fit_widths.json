@@ -1,0 +1,8 @@
+{
+  "_note": "Fixed 'fit' widths (P6 column units). types: every duration column / every cost column. columns: exact column titles (win over types). Edit freely.",
+  "types": {
+    "duration": 78,
+    "cost": 111
+  },
+  "columns": {}
+}

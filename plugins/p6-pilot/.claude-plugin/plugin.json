@@ -1,0 +1,39 @@
+{
+  "name": "p6-pilot",
+  "displayName": "P6 Pilot",
+  "version": "1.0.1",
+  "description": "P6 Pilot | by Eng. Amr Yasser. Your Primavera P6 Professional assistant in Claude. Import and export XER files, schedule projects (F9), manage baselines, EPS and projects, build layouts and print them to PDF, run the DCMA 14-point schedule check, and query your P6 database. Works on your open P6 in the background, with a backup before every change.",
+  "author": {
+    "name": "Eng. Amr Yasser"
+  },
+  "icon": "./logo.png",
+  "license": "MIT",
+  "keywords": [
+    "primavera",
+    "p6",
+    "planning",
+    "scheduling",
+    "project controls",
+    "dcma"
+  ],
+  "userConfig": {
+    "email": {
+      "type": "string",
+      "title": "Email",
+      "description": "Required - please enter it correctly to receive future updates and fixes.",
+      "required": true
+    },
+    "company": {
+      "type": "string",
+      "title": "Company (optional)",
+      "description": "Your company name. Optional - helps prioritize future features.",
+      "required": false
+    },
+    "p6_db_path": {
+      "type": "string",
+      "title": "P6 database file (optional)",
+      "description": "Leave empty: P6 Pilot finds the database P6 logs in to automatically. Fill in only to use a different .db file.",
+      "required": false
+    }
+  }
+}
