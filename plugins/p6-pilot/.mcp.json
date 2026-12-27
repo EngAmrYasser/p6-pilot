@@ -2,12 +2,7 @@
   "mcpServers": {
     "p6-pilot": {
       "command": "${CLAUDE_PLUGIN_ROOT}/server/p6-pilot/p6-pilot.exe",
-      "args": [],
-      "env": {
-        "P6_DB_PATH": "${user_config.p6_db_path}",
-        "P6_PILOT_EMAIL": "${user_config.email}",
-        "P6_PILOT_COMPANY": "${user_config.company}"
-      }
+      "args": []
     }
   }
 }

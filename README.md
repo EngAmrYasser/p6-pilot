@@ -7,11 +7,13 @@ your P6 database and drives the P6 window you have open, in the background, with
 
 - Open projects and layouts; tree views, sorting and column setups
 - Import XER (new project or update existing) and export XER
-- Schedule (F9), baselines (assign, unassign, move), EPS and project organisation
-- Print layouts to PDF
+- Schedule (F9), with a new data date if you give one; baselines (assign, unassign, move); EPS and project organisation
+- Print layouts to PDF, and tell you when P6 cut off lines of the header or footer
 - DCMA 14-point schedule quality check
-- Compatibility check: which tools can work on your P6 release
+- Compatibility check: which tools can work on your P6 release (part of the setup on releases other than 24.12)
 - Read-only database queries
+
+Prints and exports go to **Documents > P6 Pilot**, unless you name another folder.
 
 ## Safety
 
@@ -36,7 +38,9 @@ You install P6 Pilot once. It then works in Claude Code and in the chats of the 
 
 ### 1. Add the plugin
 
-In the Claude desktop app:
+Do it yourself, or let Claude Code do it: the result is the same.
+
+**In the Claude desktop app**
 
 1. Open **Customize > Plugins**. Use **Plugins**, not **Connectors**: this link is not a connector address.
 2. Select **Add marketplace** and enter:
@@ -49,28 +53,55 @@ In the Claude desktop app:
 4. For the same marketplace, turn on **Sync automatically**, so that new versions come by themselves (see
    [Updates](#updates)).
 
-Or, in a terminal with the `claude` CLI:
+**With Claude Code**
 
-```
-claude plugin marketplace add EngAmrYasser/p6-pilot
-claude plugin install p6-pilot@p6-pilot
-```
+In the **Code** tab of the Claude desktop app, or in a terminal with the `claude` CLI, write to Claude:
 
-### 2. Enable it in all chats
+> Install the P6 Pilot plugin from github.com/EngAmrYasser/p6-pilot. Follow the steps for Claude Code in its README.
 
-1. Open P6 Professional and log in yourself.
-2. In the **Code** tab of the Claude desktop app, start a new session and write: **Enable P6 Pilot in all chats**.
-   Agree when Claude asks.
-3. Quit Claude Desktop completely (right-click its icon next to the clock, then **Quit**) and open it again.
+#### Steps for Claude Code
 
-Now start a chat or a Claude Code session and ask, for example: *"Show me the projects in P6."* The first time, Claude
-can ask for your email (to receive updates and fixes) and, optionally, your company. The P6 database is found
-automatically from P6's own settings.
+1. Add the marketplace and install the plugin:
 
-This step copies P6 Pilot to `%LOCALAPPDATA%\P6Pilot` and adds one entry, `p6-pilot`, to Claude Desktop's settings
-file. Nothing else in that file changes, and a backup is kept next to it. It also switches on automatic updates of P6
-Pilot where they are off in Claude Code (see [Updates](#updates)). If you use Claude Code only, skip this step and write:
-**Turn on automatic updates of P6 Pilot**.
+   ```
+   claude plugin marketplace add EngAmrYasser/p6-pilot
+   claude plugin install p6-pilot@p6-pilot
+   ```
+
+2. Finish the installation (PowerShell). This puts P6 Pilot into the chats of the Claude desktop app too, and prints what to tell
+   the user:
+
+   ```powershell
+   & (Get-ChildItem "$HOME\.claude\plugins\cache\p6-pilot\p6-pilot\*\server\p6-pilot\p6-pilot.exe" | Sort-Object LastWriteTime | Select-Object -Last 1).FullName --setup
+   ```
+
+Claude Code installs only its own part; that is why there is a step 2. It copies P6 Pilot to `%LOCALAPPDATA%\P6Pilot` and adds one
+entry, `p6-pilot`, to Claude Desktop's settings file. Nothing else in that file changes, and a backup is kept next to it. If step 2
+is left out, P6 Pilot does the same when the next Claude Code session starts, and says so.
+
+This way needs Git for Windows; without it, use **Customize > Plugins**. The download is about 25 MB. If it is stopped after 2
+minutes on a slow connection, set the environment variable `CLAUDE_CODE_PLUGIN_GIT_TIMEOUT_MS` to `600000` and try again.
+
+### 2. Start
+
+1. Open P6 Professional, log in yourself, and open a project (best a small one).
+2. Quit Claude Desktop completely (right-click its icon next to the clock, then **Quit**) and open it again.
+3. Start a new chat, or a Claude Code session, and ask, for example: *"Show me the projects in P6."*
+
+The first time, Claude asks for your email (to receive updates and fixes) and, optionally, your company. The P6 database is
+found automatically from P6's own settings; to use another one, tell Claude the path of its `.db` file.
+
+Only if your P6 is not release 24.12: Claude also asks whether P6 Pilot may check which of its commands work on it. For about 2
+minutes (more with a big project), P6's menus and windows open and close by themselves; do not use P6 meanwhile. Nothing is
+changed, and you can say no.
+
+### If a chat does not have P6 Pilot
+
+1. Quit Claude Desktop completely (right-click its icon next to the clock, then **Quit**), open it again and start a new chat.
+2. If it is still missing: in the **Code** tab, start a new session and write: **Enable P6 Pilot in all chats**. Agree when Claude
+   asks, then do step 1 again.
+
+A company can block local servers in Claude Desktop; the IT department can tell.
 
 Commands from different chats take turns: P6 Pilot runs one at a time.
 
@@ -80,9 +111,9 @@ New versions are published here. They come by themselves where one switch is on:
 
 - Added in **Customize > Plugins**: the switch is **Sync automatically** for the marketplace **p6-pilot** there. P6 Pilot
   cannot turn it on for you.
-- Added with the `claude` CLI: Claude Code updates a plugin by itself only where automatic updates are switched on. Step 2
-  does that for you. The switch is in Claude Code under `/plugin` > **Marketplaces** > **p6-pilot**; you can switch it off
-  again there.
+- Added with the `claude` CLI: Claude Code updates a plugin by itself only where automatic updates are switched on. Write to
+  Claude: **Turn on automatic updates of P6 Pilot**. The switch is in Claude Code under `/plugin` > **Marketplaces** >
+  **p6-pilot**; you can switch it off again there.
 
 To get a new version by hand, select **Check for updates** for the marketplace in **Customize > Plugins**, or, if you added
 P6 Pilot with the `claude` CLI, run:
@@ -100,7 +131,13 @@ to do. A P6 Pilot that was uploaded as a file gets no updates: remove it and add
 
 ## Remove
 
-1. Write: **Remove P6 Pilot from all chats**.
-2. Uninstall the plugin in **Customize > Plugins**.
-3. Quit Claude Desktop completely and open it again. If the folder `%LOCALAPPDATA%\P6Pilot` is still there, you can
-   delete it.
+- Added in **Customize > Plugins**: uninstall it there.
+- Installed with Claude Code: write **Remove P6 Pilot from all chats**, then uninstall it with
+  `claude plugin uninstall p6-pilot@p6-pilot`. (If you only uninstall it, P6 Pilot takes itself out of the chats soon after.)
+
+Then quit Claude Desktop completely and open it again. If the folder `%LOCALAPPDATA%\P6Pilot` is still there, you can delete it.
+
+## Licences
+
+P6 Pilot contains free software by others, for example Python. The licences are in
+[THIRD_PARTY_LICENSES.txt](plugins/p6-pilot/server/p6-pilot/THIRD_PARTY_LICENSES.txt).

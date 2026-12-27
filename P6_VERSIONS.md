@@ -39,10 +39,12 @@ The other known differences are in menu items that P6 Pilot does not use.
 
 ## Check your own release
 
-Open P6 and a small project in it, and ask Claude: **"Check whether P6 Pilot works with my P6."**
+On a release other than 24.12, this check is the last step of the setup: Claude asks you once, when P6 is open with a project in
+it. To run it again, open a small project in P6 and ask Claude: **"Check whether P6 Pilot works with my P6."**
 
 The check opens the menus and windows that P6 Pilot uses, looks for what it needs in them, and closes them with Cancel. It changes
-nothing in your projects, and compares the database before and after. It takes a few minutes. The answer lists:
+nothing in your projects, and compares the database before and after. It takes about 2 minutes, more with a big project; do not use
+P6 meanwhile. The answer lists:
 
 - the tools that find everything they need,
 - the tools that cannot work on your release, and what they did not find,
