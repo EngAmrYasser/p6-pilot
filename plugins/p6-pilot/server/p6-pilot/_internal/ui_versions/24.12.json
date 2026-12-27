@@ -1,0 +1,1091 @@
+{
+ "release": "24.12",
+ "status": "tested",
+ "build": "24.12.0.51267",
+ "seen": [
+  "The real P6 Professional 24.12.0.51267, stand-alone on SQLite: every command of P6 Pilot was built and run on it. The windows, buttons, popup menus, toolbars, places and colours below, and the main menu, were read there. Its Admin and Help menus come from Oracle's help of 24."
+ ],
+ "help": "https://docs.oracle.com/cd/F88968_01/client_help/en_US/",
+ "title": "Primavera P6 Professional 24",
+ "bars": {
+  "Main Menu": [
+   "File",
+   "Edit",
+   "View",
+   "Project",
+   "Enterprise",
+   "Tools",
+   "Admin",
+   "Help"
+  ],
+  "Standard": [
+   "New",
+   "Open",
+   "Close All",
+   "Refresh Data"
+  ],
+  "Edit": [
+   "Add",
+   "Delete",
+   "Cut",
+   "Copy",
+   "Paste"
+  ],
+  "Project": [
+   "Activities",
+   "Additional Activities View",
+   "WBS",
+   "Resource Assignments",
+   "WPs & &Docs",
+   "Expenses",
+   "Risks"
+  ],
+  "Enterprise": [
+   "Projects",
+   "Resources",
+   "Reports",
+   "Tracking"
+  ],
+  "Tools": [
+   "Schedule ",
+   "Level Resources",
+   "Progress Spotlight",
+   "Progress Line",
+   "Update Progress",
+   "Disable Auto-Reorganization",
+   "Recalculate Assignment Costs"
+  ],
+  "Print": [
+   "Print",
+   "Print Preview"
+  ]
+ },
+ "menus": {
+  "File": [
+   "New",
+   "Open",
+   "Close All",
+   "Page Setup",
+   "Print Setup",
+   "Print Preview",
+   "Print",
+   "Import",
+   "Export",
+   "Send Project",
+   "Select Project Portfolio",
+   "Commit Changes",
+   "Refresh Data",
+   "Recent Projects",
+   "Exit"
+  ],
+  "Edit": [
+   "Undo",
+   "Cut",
+   "Copy",
+   "Paste",
+   "Add",
+   "Delete",
+   "Dissolve",
+   "Renumber Activity IDs",
+   "Assign",
+   "Link Activities",
+   "Unlink Activities",
+   "Fill Down",
+   "Select All",
+   "Find",
+   "Find Next",
+   "Replace",
+   "Spell Check",
+   "User Preferences"
+  ],
+  "View": [
+   "Layout",
+   "Show on Top",
+   "Show on Bottom",
+   "Bottom Layout Options",
+   "Bars",
+   "Columns",
+   "Time Scale",
+   "Filter By",
+   "Group and Sort by",
+   "Progress Spotlight",
+   "Progress Line",
+   "Attachments",
+   "Line Numbers",
+   "Activity Critical Path",
+   "Check Schedule",
+   "Table Font and Row",
+   "Activity Network",
+   "Arrange Children",
+   "Align Children",
+   "Chart Box Template",
+   "Chart Font and Colors",
+   "Launch",
+   "Hint Help",
+   "Status Bar",
+   "Zoom",
+   "Expand All",
+   "Collapse All",
+   "Collapse To",
+   "Toolbars",
+   "Reset All Toolbars",
+   "Lock All Toolbars",
+   "Tab Groups"
+  ],
+  "View > Layout": [
+   "New Layout",
+   "Open Layout",
+   "Save Layout",
+   "Save Layout As"
+  ],
+  "Project": [
+   "Activities",
+   "Additional Activities View",
+   "Resource Assignments",
+   "WBS",
+   "Assign Baselines",
+   "Maintain Baselines",
+   "Expenses",
+   "WPs & &Docs",
+   "Thresholds",
+   "Issues",
+   "Risks",
+   "Set Default Project"
+  ],
+  "Enterprise": [
+   "Projects",
+   "Enterprise Project Structure",
+   "Tracking",
+   "Project Portfolios",
+   "Resources",
+   "Roles",
+   "OBS",
+   "Resource Codes",
+   "Project Codes",
+   "Activity Codes",
+   "Role Codes",
+   "Assignment Codes",
+   "User Defined Fields",
+   "Stored Images",
+   "Calendars",
+   "Resource Shifts",
+   "Activity Step Templates",
+   "Cost Accounts",
+   "Funding Sources",
+   "Resource Curves",
+   "External Applications"
+  ],
+  "Tools": [
+   "Schedule ",
+   "Check Schedule Report",
+   "Level Resources",
+   "Apply Actuals",
+   "Update Progress",
+   "Recalculate Assignment Costs",
+   "Summarize",
+   "Store Period Performance",
+   "Disable Auto-Reorganization",
+   "Global Change",
+   "Monitor Thresholds",
+   "Issue Navigator",
+   "Visualizer",
+   "Reports",
+   "Report Wizard",
+   "Project Checker",
+   "Publish",
+   "Top Down Estimation",
+   "Schedule Comparison"
+  ],
+  "Admin": [
+   "Users",
+   "Security Profiles",
+   "Admin Preferences",
+   "Admin Categories",
+   "Currencies",
+   "Financial Period Calendars"
+  ],
+  "Help": [
+   "Local Help",
+   "What's New",
+   "Online Help",
+   "About Primavera P6 Professional"
+  ]
+ },
+ "commands": {
+  "Import": {
+   "menu": [
+    "File",
+    "Import"
+   ]
+  },
+  "Export": {
+   "menu": [
+    "File",
+    "Export"
+   ]
+  },
+  "Open": {
+   "bar": [
+    "Standard",
+    "Open"
+   ],
+   "menu": [
+    "File",
+    "Open"
+   ]
+  },
+  "Close All": {
+   "bar": [
+    "Standard",
+    "Close All"
+   ],
+   "menu": [
+    "File",
+    "Close All"
+   ]
+  },
+  "Refresh Data": {
+   "bar": [
+    "Standard",
+    "Refresh Data"
+   ],
+   "menu": [
+    "File",
+    "Refresh Data"
+   ]
+  },
+  "Print Preview": {
+   "bar": [
+    "Print",
+    "Print Preview"
+   ],
+   "menu": [
+    "File",
+    "Print Preview"
+   ]
+  },
+  "Cut": {
+   "bar": [
+    "Edit",
+    "Cut"
+   ],
+   "menu": [
+    "Edit",
+    "Cut"
+   ]
+  },
+  "Copy": {
+   "bar": [
+    "Edit",
+    "Copy"
+   ],
+   "menu": [
+    "Edit",
+    "Copy"
+   ]
+  },
+  "Paste": {
+   "bar": [
+    "Edit",
+    "Paste"
+   ],
+   "menu": [
+    "Edit",
+    "Paste"
+   ]
+  },
+  "Find": {
+   "menu": [
+    "Edit",
+    "Find"
+   ]
+  },
+  "Open Layout": {
+   "menu": [
+    "View",
+    "Layout",
+    "Open Layout"
+   ]
+  },
+  "Save Layout": {
+   "menu": [
+    "View",
+    "Layout",
+    "Save Layout"
+   ]
+  },
+  "Save Layout As": {
+   "menu": [
+    "View",
+    "Layout",
+    "Save Layout As"
+   ]
+  },
+  "Expand All": {
+   "menu": [
+    "View",
+    "Expand All"
+   ]
+  },
+  "Collapse To": {
+   "menu": [
+    "View",
+    "Collapse To"
+   ]
+  },
+  "Activities": {
+   "bar": [
+    "Project",
+    "Activities"
+   ],
+   "menu": [
+    "Project",
+    "Activities"
+   ]
+  },
+  "Assign Baselines": {
+   "menu": [
+    "Project",
+    "Assign Baselines"
+   ]
+  },
+  "Maintain Baselines": {
+   "menu": [
+    "Project",
+    "Maintain Baselines"
+   ]
+  },
+  "Projects": {
+   "bar": [
+    "Enterprise",
+    "Projects"
+   ],
+   "menu": [
+    "Enterprise",
+    "Projects"
+   ]
+  },
+  "Enterprise Project Structure": {
+   "menu": [
+    "Enterprise",
+    "Enterprise Project Structure"
+   ]
+  },
+  "Schedule": {
+   "bar": [
+    "Tools",
+    "Schedule "
+   ],
+   "menu": [
+    "Tools",
+    "Schedule "
+   ]
+  }
+ },
+ "also_called": {
+  "Open Layout": [
+   "Open"
+  ],
+  "Save Layout": [
+   "Save"
+  ],
+  "Save Layout As": [
+   "Save As"
+  ],
+  "Layout": [
+   "Layouts"
+  ],
+  "Expand All": [
+   "Expand"
+  ],
+  "Enterprise Project Structure": [
+   "Enterprise Project Structure (EPS)",
+   "EPS"
+  ],
+  "Open": [
+   "Open Project"
+  ],
+  "Refresh Data": [
+   "Refresh"
+  ]
+ },
+ "popups": {
+  "Layout": {
+   "opened by": "the bar that starts with 'Layout:' above the activity table",
+   "items": [
+    "Layout >",
+    "-",
+    "Bars...",
+    "Bar Chart Options...",
+    "Columns...",
+    "Timescale...",
+    "Progress Spotlight",
+    "Progress Line",
+    "Attachments >",
+    "Table Font and Row...",
+    "Activity Network >",
+    "Bottom Layout Options...",
+    "-",
+    "Filters...",
+    "Group and Sort...",
+    "-",
+    "Show on Top >",
+    "Show on Bottom >",
+    "-",
+    "Hint Help",
+    "-",
+    "Expand All",
+    "Collapse All",
+    "Collapse To..."
+   ]
+  },
+  "Projects row: project": {
+   "opened by": "a right-click on a project in the Projects view",
+   "items": [
+    "Open Project",
+    "Project Details",
+    "Summarize Project...",
+    "Delete Project Summaries...",
+    "Create Reflection...",
+    "-",
+    "Cut",
+    "Copy",
+    "Paste",
+    "Fill Down",
+    "-",
+    "Add",
+    "Delete",
+    "-",
+    "Columns >",
+    "Table Font and Row...",
+    "Chart Box Template >",
+    "Chart Font and Colors...",
+    "-",
+    "Filter By >",
+    "Group and Sort By >",
+    "-",
+    "Zoom >",
+    "-",
+    "Expand All",
+    "Collapse All",
+    "Collapse To..."
+   ]
+  },
+  "Projects row: EPS": {
+   "opened by": "a right-click on an EPS in the Projects view",
+   "items": [
+    "Open Project",
+    "Project Details",
+    "Summarize Project...",
+    "Delete Project Summaries...",
+    "-",
+    "Cut",
+    "Copy",
+    "Paste",
+    "Fill Down",
+    "-",
+    "Add",
+    "Delete",
+    "-",
+    "Columns >",
+    "Table Font and Row...",
+    "Chart Box Template >",
+    "Chart Font and Colors...",
+    "-",
+    "Filter By >",
+    "Group and Sort By >",
+    "-",
+    "Zoom >",
+    "-",
+    "Expand All",
+    "Collapse All",
+    "Collapse To..."
+   ]
+  },
+  "Display": {
+   "opened by": "the Display bar of the choosers (Open Project, Select Project...)",
+   "items": [
+    "Find",
+    "Find Next",
+    "-",
+    "Print Preview",
+    "-",
+    "Columns >",
+    "Table Font and Row...",
+    "-",
+    "Filter By >",
+    "Group and Sort By >",
+    "-",
+    "Expand All",
+    "Collapse All"
+   ]
+  },
+  "Display: EPS": {
+   "opened by": "the Display bar of the EPS window",
+   "items": [
+    "Details",
+    "Chart View",
+    "-",
+    "Find",
+    "Find Next",
+    "-",
+    "Print Preview",
+    "-",
+    "Arrange Children >",
+    "Align Children >",
+    "Columns >",
+    "Table Font and Row...",
+    "Chart Box Template >",
+    "Chart Font and Colors...",
+    "-",
+    "Zoom >"
+   ]
+  },
+  "Available Options": {
+   "opened by": "the Available Options bar of the Columns window",
+   "items": [
+    "Find",
+    "-",
+    "Table Font and Row...",
+    "-",
+    "Group and Sort By >",
+    "-",
+    "Hint Help",
+    "-",
+    "Expand All",
+    "Collapse All"
+   ]
+  }
+ },
+ "windows": [
+  {
+   "class": "TDevxMainForm",
+   "title": "Primavera P6 Professional 24",
+   "bars": [
+    "Layout:",
+    "Filter"
+   ],
+   "panels": [
+    "Activities",
+    "Projects"
+   ]
+  },
+  {
+   "class": "TfrmSelectProject",
+   "title": "Open Project",
+   "buttons": [
+    "&Open",
+    "Cancel"
+   ],
+   "bars": [
+    "Display"
+   ]
+  },
+  {
+   "class": "TfrmWizard",
+   "title": "Import",
+   "pages": [
+    "FILE_FORMAT",
+    "IMPORT_DATA_TYPE",
+    "FILE_NAME",
+    "XER_PROJECTS",
+    "XER_IMPORT_CONFIG",
+    "SUCCESS"
+   ],
+   "buttons": [
+    "Cancel",
+    "&Next",
+    "Finish",
+    "&Close",
+    "..."
+   ],
+   "radios": [
+    "Primavera PM - (XER)",
+    "Project"
+   ],
+   "choices": [
+    "Update Existing Project",
+    "Create New Project"
+   ]
+  },
+  {
+   "class": "TfrmWizard",
+   "title": "Export",
+   "pages": [
+    "FILE_FORMAT",
+    "EXPORT_DATA_TYPE",
+    "XER_PROJECTS_TO_EXPORT",
+    "XER_FILE_NAME"
+   ],
+   "buttons": [
+    "Cancel",
+    "&Next",
+    "Finish",
+    "&Close",
+    "..."
+   ],
+   "radios": [
+    "Primavera PM - (XER)",
+    "Project"
+   ]
+  },
+  {
+   "class": "TfrmVQLookup",
+   "title": "Select Project"
+  },
+  {
+   "class": "TfrmVQLookup",
+   "title": "Select EPS to add into"
+  },
+  {
+   "class": "TfrmVQLookup",
+   "title": "Select Project Baseline",
+   "icons": 4
+  },
+  {
+   "class": "TfrmScheduler",
+   "title": "Schedule",
+   "buttons": [
+    "Cancel",
+    "Schedule",
+    "Options..."
+   ],
+   "radios": [
+    "All Projects use their own data date",
+    "Apply selected data date to all open projects"
+   ]
+  },
+  {
+   "class": "TfrmSchedulerOption",
+   "title": "Schedule Options",
+   "buttons": [
+    "Close",
+    "Cancel"
+   ],
+   "radios": [
+    "Retained Logic",
+    "Progress Override",
+    "Actual Dates"
+   ]
+  },
+  {
+   "class": "TfrmERMsg",
+   "title": "Primavera P6 Professional 24",
+   "buttons": [
+    "&Yes",
+    "&No",
+    "&OK",
+    "&Cancel"
+   ]
+  },
+  {
+   "class": "TfrmExceptionBrief",
+   "title": "Event",
+   "buttons": [
+    "&OK"
+   ]
+  },
+  {
+   "class": "TfrmEHandler",
+   "title": "",
+   "buttons": [
+    "Ig&nore"
+   ]
+  },
+  {
+   "class": "TfrmProjectBaselineAssign",
+   "title": "Assign Baselines",
+   "buttons": [
+    "OK",
+    "Cancel",
+    "..."
+   ],
+   "choices": [
+    "<Current Project>",
+    "<None>"
+   ]
+  },
+  {
+   "class": "TfrmProjectBaselineMaintenance",
+   "title": "Maintain Baselines",
+   "buttons": [
+    "Close",
+    "Add",
+    "Restore"
+   ]
+  },
+  {
+   "class": "TfrmAddBLOption",
+   "title": "Add New Baseline",
+   "buttons": [
+    "OK",
+    "Cancel"
+   ],
+   "radios": [
+    "Save a copy of the current project as a new baseline",
+    "Convert another project to a new baseline of the current project"
+   ]
+  },
+  {
+   "class": "TfrmSelectBaselineProject",
+   "title": "Select Project",
+   "icons": 3,
+   "bars": [
+    "Display"
+   ]
+  },
+  {
+   "class": "TFrmActivityViewOpen",
+   "title": "Open Layout",
+   "buttons": [
+    "Open",
+    "Cancel"
+   ]
+  },
+  {
+   "class": "TfrmSaveView",
+   "title": "Save Layout As",
+   "buttons": [
+    "Save",
+    "Cancel"
+   ]
+  },
+  {
+   "class": "TfrmPrintPreview",
+   "title": "Print Preview",
+   "icons": 14
+  },
+  {
+   "class": "TfrmPageSetup",
+   "title": "Page Setup",
+   "buttons": [
+    "OK",
+    "Cancel",
+    "Modify"
+   ],
+   "radios": [
+    "Po&rtrait",
+    "&Landscape"
+   ],
+   "tabs": [
+    "Page",
+    "Margins",
+    "Header",
+    "Footer",
+    "Options"
+   ]
+  },
+  {
+   "class": "TfrmHTMLEditor",
+   "title": "Text/Logo",
+   "buttons": [
+    "OK",
+    "Cancel"
+   ]
+  },
+  {
+   "class": "TfrmEditColumns2",
+   "title": "Columns",
+   "buttons": [
+    "OK",
+    "Cancel",
+    "Edit Column..."
+   ],
+   "bars": [
+    "Available Options"
+   ],
+   "icons": 4
+  },
+  {
+   "class": "TfrmEditColumnDetailSettings",
+   "title": "Edit Column",
+   "buttons": [
+    "OK",
+    "Cancel"
+   ],
+   "radios": [
+    "Left",
+    "Center",
+    "Right"
+   ]
+  },
+  {
+   "class": "TfrmSelectFilter",
+   "title": "Filters",
+   "buttons": [
+    "OK",
+    "Cancel",
+    "Apply"
+   ],
+   "checks": [
+    "All Activities"
+   ],
+   "radios": [
+    "All selected filters",
+    "Any selected filter"
+   ]
+  },
+  {
+   "class": "TfrmCollapseTo",
+   "title": "Collapse to",
+   "buttons": [
+    "OK",
+    "Cancel"
+   ],
+   "choices": [
+    "WBS Level 1"
+   ]
+  },
+  {
+   "class": "TfrmEPSDict",
+   "title": "Enterprise Project Structure (EPS)",
+   "buttons": [
+    "Close",
+    "Add",
+    "Delete",
+    "Cut",
+    "Paste"
+   ],
+   "bars": [
+    "Display: EPS"
+   ],
+   "icons": 4
+  },
+  {
+   "class": "TfrmCopyProjectOption",
+   "title": "Copy Project Options",
+   "buttons": [
+    "OK",
+    "Cancel"
+   ]
+  },
+  {
+   "class": "TfrmCopyBaselineForm",
+   "title": "Copy Baselines",
+   "buttons": [
+    "OK",
+    "Cancel"
+   ]
+  },
+  {
+   "class": "TfrmConsentMessage",
+   "title": "Consent Notice"
+  },
+  {
+   "class": "TCThreadProgressForm",
+   "title": ""
+  },
+  {
+   "class": "TfrmProgress",
+   "title": ""
+  },
+  {
+   "class": "ComboLBox",
+   "title": ""
+  },
+  {
+   "class": "#32770",
+   "title": "Find",
+   "buttons": [
+    "&Find Next",
+    "Cancel"
+   ],
+   "checks": [
+    "Match &whole word only",
+    "Match &case",
+    "W&rap around"
+   ]
+  },
+  {
+   "class": "#32770",
+   "title": "Select Import File",
+   "ids": {
+    "name": 1148,
+    "open": 1,
+    "cancel": 2
+   }
+  },
+  {
+   "class": "#32770",
+   "title": "Save File",
+   "ids": {
+    "name": 1148,
+    "save": 1,
+    "cancel": 2
+   }
+  },
+  {
+   "class": "#32770",
+   "title": "Print",
+   "ids": {
+    "ok": 1,
+    "cancel": 2,
+    "printer": 1139,
+    "all pages": 1056
+   }
+  },
+  {
+   "class": "#32770",
+   "title": "Save Print Output As",
+   "ids": {
+    "name": 1148,
+    "save": 1,
+    "cancel": 2
+   }
+  }
+ ],
+ "controls": {
+  "button": [
+   "TCUltraButton",
+   "TBitBtn",
+   "TButton",
+   "Button"
+  ],
+  "radio": [
+   "TRadioButton"
+  ],
+  "check": [
+   "TCheckBox",
+   "Button"
+  ],
+  "edit": [
+   "TCDBEdit",
+   "TCDBSpinEdit",
+   "TCCalendarDBEdit",
+   "Edit"
+  ],
+  "list box": [
+   "TCMappedCombo",
+   "TCDBMappedCombo",
+   "TCCombo"
+  ],
+  "text": [
+   "TMemo",
+   "TCMemo"
+  ],
+  "table": [
+   "TCVirtualQueryGrid"
+  ],
+  "other": [
+   "TPage",
+   "TcsPage",
+   "TCCSNotebook",
+   "TCPropertyGrid",
+   "TCfmeHFPictureSectionDetail",
+   "TCfmeHFTextLogoSectionDetail",
+   "TDevxChildFormDockPanel",
+   "TdxBarControl",
+   "TdxBarSubMenuControl",
+   "#32768",
+   "Internet Explorer_Server",
+   "TApplication",
+   "Internet Explorer_Hidden",
+   "TLabel",
+   "Static"
+  ]
+ },
+ "forms": {
+  "assign baselines": "fields",
+  "schedule": "own dates",
+  "projects view": "right-click"
+ },
+ "places": {
+  "about": "Icon buttons have no text: they are known by their place. Pixels are those of a P6 window at 100 % scaling.",
+  "print preview icons": {
+   "count": 14,
+   "page setup": 0,
+   "print": 2,
+   "close": -1
+  },
+  "baseline chooser icons": {
+   "count": 4,
+   "clear": 2
+  },
+  "select baseline project icons": {
+   "count": 3,
+   "select": 1
+  },
+  "columns middle icons": {
+   "count": 4,
+   "add": 0,
+   "remove": 2
+  },
+  "eps arrows": {
+   "count": 4,
+   "left": 0,
+   "up": 1,
+   "down": 2,
+   "right": 3
+  },
+  "projects view columns": {
+   "id": 0,
+   "name": 1
+  },
+  "page setup tabs": {
+   "Page": 0,
+   "Margins": 1,
+   "Header": 2,
+   "Footer": 3,
+   "Options": 4
+  },
+  "page setup tab height": [
+   15,
+   10,
+   20
+  ],
+  "tab strip": {
+   "from": 15,
+   "to": 600,
+   "step": 25,
+   "height": [
+    51,
+    45,
+    57
+   ]
+  },
+  "filter name x": 150,
+  "filter box from right": 40,
+  "eps id x": 170,
+  "table header": {
+   "height": 28,
+   "click y": 10,
+   "arrow": {
+    "x": [
+     14,
+     1
+    ],
+    "y": [
+     12,
+     23
+    ]
+   }
+  }
+ },
+ "colours": {
+  "about": "The selected row is painted in Windows' own highlight colour and the frame of the focused cell in its opposite: both are asked from Windows. These are the values on a usual Windows 10 / 11.",
+  "selected row": [
+   0,
+   120,
+   215
+  ],
+  "focused cell": [
+   255,
+   135,
+   40
+  ]
+ },
+ "changes": [
+  {
+   "until": "24.3",
+   "what": "Edit has no Unlink Activities",
+   "menus": {
+    "Edit": {
+     "without": [
+      "Unlink Activities"
+     ]
+    }
+   },
+   "source": "Cumulative Feature Overview, 24.4"
+  }
+ ]
+}

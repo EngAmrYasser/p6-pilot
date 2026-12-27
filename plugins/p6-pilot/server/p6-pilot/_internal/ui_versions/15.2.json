@@ -1,0 +1,25 @@
+{
+ "release": "15.2",
+ "like": "16.1",
+ "status": "simulated",
+ "title": "Primavera P6 Professional R15.2",
+ "seen": [
+  "No picture of this release was found: what is written here comes from Oracle's own help and feature list only."
+ ],
+ "help": "https://docs.oracle.com/cd/E63417_01/client_help/en_US/",
+ "changes": [
+  {
+   "until": "15.2",
+   "what": "Tools has Claim Digger",
+   "menus": {
+    "Tools": {
+     "with": [
+      "Claim Digger"
+     ],
+     "before": "Schedule Comparison"
+    }
+   },
+   "source": "Oracle's help of P6 15.2 and 16.1, Tools menu"
+  }
+ ]
+}

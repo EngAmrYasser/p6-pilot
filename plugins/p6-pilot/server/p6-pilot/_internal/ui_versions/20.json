@@ -1,0 +1,50 @@
+{
+ "release": "20",
+ "like": "21",
+ "status": "simulated",
+ "title": "Primavera P6 Professional 20",
+ "seen": [
+  "Pictures: the Project menu, Maintain Baselines and Add New Baseline with the same two options as 24.12. https://www.taradigm.com/how-to-create-project-baselines-in-primavera-p6-professional/"
+ ],
+ "help": "https://docs.oracle.com/cd/F25600_01/client_help/en_US/",
+ "changes": [
+  {
+   "until": "20.5",
+   "what": "The Schedule window has one data date box, without 'All Projects use their own data date' and 'Apply selected data date to all open projects'",
+   "pilot": "It writes the new data date in that box.",
+   "forms": {
+    "schedule": "one date"
+   },
+   "source": "Oracle's Cumulative Feature Overview, https://docs.oracle.com/cd/E64687_01/EPPM/EPPM_CFO.html (20.6); picture of 17, https://tensix.com/displaying-the-critical-path-of-multiple-open-projects-in-primavera-p6/"
+  },
+  {
+   "until": "20.5",
+   "what": "Enterprise has no Role Codes",
+   "menus": {
+    "Enterprise": {
+     "without": [
+      "Role Codes"
+     ]
+    }
+   },
+   "source": "Oracle's Cumulative Feature Overview, https://docs.oracle.com/cd/E64687_01/EPPM/EPPM_CFO.html (20.6)"
+  },
+  {
+   "until": "20.9",
+   "what": "Admin has Financial Periods",
+   "menus": {
+    "Admin": {
+     "items": [
+      "Users",
+      "Security Profiles",
+      "Admin Preferences",
+      "Admin Categories",
+      "Currencies",
+      "Financial Periods"
+     ]
+    }
+   },
+   "source": "Oracle's Cumulative Feature Overview, https://docs.oracle.com/cd/E64687_01/EPPM/EPPM_CFO.html (20.10)"
+  }
+ ]
+}

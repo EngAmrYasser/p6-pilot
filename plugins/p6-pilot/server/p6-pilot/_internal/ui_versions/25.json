@@ -1,0 +1,22 @@
+{
+ "release": "25",
+ "like": "24.12",
+ "status": "simulated",
+ "title": "Primavera P6 Professional 25",
+ "seen": [
+  "No picture of this release was found: what is written here comes from Oracle's own help and feature list only."
+ ],
+ "help": "https://docs.oracle.com/cd/G18296_01/client_help/en_US/",
+ "changes": [
+  {
+   "since": "25.10",
+   "what": "Maintain Baselines > Add can convert several projects at once, so the option has another text",
+   "pilot": "It finds the option by its first word, Convert: the exact text was not seen.",
+   "forms": {
+    "convert option": "Convert other projects to new baselines of the current project"
+   },
+   "source": "Oracle's Cumulative Feature Overview, https://docs.oracle.com/cd/E64687_01/EPPM/EPPM_CFO.html (25.10); the exact text was not seen",
+   "limit": "Maintain Baselines > Add > 'Convert another project...' is found by its first word: the exact text of this release was not seen."
+  }
+ ]
+}

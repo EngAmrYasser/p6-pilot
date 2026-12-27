@@ -1,0 +1,25 @@
+{
+ "release": "15.1",
+ "like": "15.2",
+ "status": "simulated",
+ "title": "Primavera P6 Professional R15.1",
+ "seen": [
+  "Pictures: the main window with its title, the Layout menu (the same 24 items in the same order as 24.12), Open Layout, Filters, the Import and Export wizards. https://tensix.com/exporting-and-importing-layouts-in-primavera-p6-professional/ and https://tensix.com/organizing-filters-by-project-layouts-in-primavera-p6-professional/"
+ ],
+ "help": "https://docs.oracle.com/cd/E58732_01/client_help/en_US/",
+ "changes": [
+  {
+   "until": "15.1",
+   "what": "Tools has Set Language",
+   "menus": {
+    "Tools": {
+     "with": [
+      "Set Language"
+     ],
+     "before": "Schedule Comparison"
+    }
+   },
+   "source": "Oracle's help of P6 15.1 and 15.2, Tools menu"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "release": "26",
+ "like": "25",
+ "status": "simulated",
+ "title": "Primavera P6 Professional 26",
+ "seen": [
+  "No picture of this release was found: what is written here comes from Oracle's own help and feature list only."
+ ],
+ "help": "https://docs.oracle.com/en/industries/construction-engineering/primavera-p6-professional/26/pro-help/",
+ "changes": [
+  {
+   "since": "26.4",
+   "what": "A 'Help Us Improve' survey can show after the log-in",
+   "pilot": "It does not answer it: it asks the user to close it, and works after that.",
+   "forms": {
+    "survey": "after log-in"
+   },
+   "source": "Oracle's Cumulative Feature Overview, https://docs.oracle.com/cd/E64687_01/EPPM/EPPM_CFO.html (26.4)",
+   "limit": "The survey box after the log-in must be closed by the user before P6 Pilot can work."
+  },
+  {
+   "since": "26.1",
+   "what": "Help has 'Share Your Feedback'",
+   "menus": {
+    "Help": {
+     "with": [
+      "Share Your Feedback"
+     ]
+    }
+   },
+   "source": "Oracle's help of P6 26, Help menu"
+  }
+ ]
+}

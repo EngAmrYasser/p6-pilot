@@ -1,0 +1,63 @@
+{
+ "release": "22",
+ "like": "23",
+ "status": "simulated",
+ "title": "Primavera P6 Professional 22",
+ "seen": [
+  "Pictures: Print Preview (same icons) and Page Setup (same five tabs). https://tensix.com/sizing-the-activity-table-for-printout-in-p6-professional/"
+ ],
+ "help": "https://docs.oracle.com/cd/F51303_01/client_help/en_US/",
+ "changes": [
+  {
+   "until": "22.5",
+   "what": "Assign Baselines has five drop-down lists instead of fields with a '...' button",
+   "pilot": "It chooses the baseline in the list by its name.",
+   "forms": {
+    "assign baselines": "lists"
+   },
+   "source": "Oracle's Cumulative Feature Overview, https://docs.oracle.com/cd/E64687_01/EPPM/EPPM_CFO.html (22.6); picture of 16.1, https://tensix.com/controlling-the-project-baseline-in-primavera-p6/"
+  },
+  {
+   "until": "22.7",
+   "what": "No Additional Activities View",
+   "menus": {
+    "Project": {
+     "without": [
+      "Additional Activities View"
+     ]
+    }
+   },
+   "bars": {
+    "Project": {
+     "without": [
+      "Additional Activities View"
+     ]
+    }
+   },
+   "source": "Oracle's Cumulative Feature Overview, https://docs.oracle.com/cd/E64687_01/EPPM/EPPM_CFO.html (22.8)"
+  },
+  {
+   "until": "22.3",
+   "what": "No Check Schedule and no Activity Critical Path in View",
+   "menus": {
+    "View": {
+     "without": [
+      "Check Schedule",
+      "Activity Critical Path"
+     ]
+    }
+   },
+   "source": "Oracle's Cumulative Feature Overview, https://docs.oracle.com/cd/E64687_01/EPPM/EPPM_CFO.html (22.4)"
+  },
+  {
+   "until": "22.8",
+   "what": "Copy Project Options has no Visualizer Layouts",
+   "copy options": {
+    "without": [
+     "Visualizer Layouts"
+    ]
+   },
+   "source": "Oracle's Cumulative Feature Overview, https://docs.oracle.com/cd/E64687_01/EPPM/EPPM_CFO.html (22.9)"
+  }
+ ]
+}

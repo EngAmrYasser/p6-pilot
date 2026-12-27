@@ -1,0 +1,30 @@
+{
+ "release": "17",
+ "like": "18",
+ "status": "simulated",
+ "title": "Primavera P6 Professional 17",
+ "seen": [
+  "Picture: the Schedule window with its one data date box. https://tensix.com/displaying-the-critical-path-of-multiple-open-projects-in-primavera-p6/"
+ ],
+ "help": "https://docs.oracle.com/cd/E80668_01/client_help/en_US/",
+ "changes": [
+  {
+   "until": "17.12",
+   "what": "Enterprise has no Stored Images; File has Import from Contract Management",
+   "menus": {
+    "Enterprise": {
+     "without": [
+      "Stored Images"
+     ]
+    },
+    "File": {
+     "with": [
+      "Import from Contract Management"
+     ],
+     "before": "Select Project Portfolio"
+    }
+   },
+   "source": "Oracle's help of P6 17 and 18, menus"
+  }
+ ]
+}

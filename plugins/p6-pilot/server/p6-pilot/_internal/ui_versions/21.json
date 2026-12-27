@@ -1,0 +1,26 @@
+{
+ "release": "21",
+ "like": "22",
+ "status": "simulated",
+ "title": "Primavera P6 Professional 21",
+ "seen": [
+  "No picture of this release was found: what is written here comes from Oracle's own help and feature list only."
+ ],
+ "help": "https://docs.oracle.com/cd/F37128_01/client_help/en_US/",
+ "changes": [
+  {
+   "until": "21.12",
+   "what": "The Help menu has shorter names",
+   "menus": {
+    "Help": {
+     "items": [
+      "Local Help",
+      "Online Help",
+      "About"
+     ]
+    }
+   },
+   "source": "Oracle's help of P6 21 and 22, Help menu"
+  }
+ ]
+}

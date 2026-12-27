@@ -1,0 +1,11 @@
+{
+ "release": "16.1",
+ "like": "16.2",
+ "status": "simulated",
+ "title": "Primavera P6 Professional R16.1",
+ "seen": [
+  "Pictures: Assign Baselines with five drop-down lists, Maintain Baselines, Columns and Edit Column (same as 24.12), Page Setup (same five tabs), the Export wizard. https://tensix.com/controlling-the-project-baseline-in-primavera-p6/ and https://tensix.com/how-to-customize-activity-table-column-headers-in-primavera-p6/"
+ ],
+ "help": "https://docs.oracle.com/cd/E68202_01/client_help/en_US/",
+ "changes": []
+}
