@@ -91,8 +91,10 @@ minutes on a slow connection, set the environment variable `CLAUDE_CODE_PLUGIN_G
 2. Quit Claude Desktop completely (right-click its icon next to the clock, then **Quit**) and open it again.
 3. Start a new chat, or a Claude Code session, and ask, for example: *"Show me the projects in P6."*
 
-The first time, Claude asks for your email (to receive updates and fixes) and, optionally, your company. The P6 database is
-found automatically from P6's own settings; to use another one, tell Claude the path of its `.db` file.
+The first time, Claude asks for your email (to receive updates and fixes) and, optionally, your company. P6 Pilot needs the email
+before its first command, and asks for it only once. Claude may offer an address that it knows; P6 Pilot gets it only after your
+yes. In the same message Claude tells you how new versions reach you (see [Updates](#updates)). The P6 database is found
+automatically from P6's own settings; to use another one, tell Claude the path of its `.db` file.
 
 Only if your P6 is not release 24.12: Claude also asks whether P6 Pilot may check which of its commands work on it. For about 2
 minutes (more with a big project), P6's menus and windows open and close by themselves; do not use P6 meanwhile. Nothing is
@@ -114,9 +116,10 @@ New versions are published here. They come by themselves where one switch is on:
 
 - Added in **Customize > Plugins**: the switch is **Sync automatically** for the marketplace **p6-pilot** there. P6 Pilot
   cannot turn it on for you.
-- Added with the `claude` CLI: Claude Code updates a plugin by itself only where automatic updates are switched on. Write to
-  Claude: **Turn on automatic updates of P6 Pilot**. The switch is in Claude Code under `/plugin` > **Marketplaces** >
-  **p6-pilot**; you can switch it off again there.
+- Added with the `claude` CLI: Claude Code updates a plugin by itself only where automatic updates are switched on. P6 Pilot
+  switches them on for itself when you give your email, unless you say no. To do it later, write to Claude: **Turn on automatic
+  updates of P6 Pilot**. The switch is in Claude Code under `/plugin` > **Marketplaces** > **p6-pilot**; you can switch it off
+  again there.
 
 To get a new version by hand, select **Check for updates** for the marketplace in **Customize > Plugins**, or, if you added
 P6 Pilot with the `claude` CLI, run:

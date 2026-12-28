@@ -14,6 +14,10 @@ Look for tools of a server named `p6-pilot` (for example `engine_status`), and s
 demand. If they are there, use them. Start with `engine_status` to see whether P6 is open. The user opens P6 and logs
 in; never ask for the P6 password.
 
+P6 Pilot needs the user's email once, before its first command. When a result has `p6pilot_register`, ask for the email and,
+optionally, the company, tell them in the same message what it says about new versions, call `register_user`, then go on with
+what the user asked for. If you know their address, offer it: a yes is enough. Never use one without their word.
+
 P6 Pilot is tested on P6 24.12. On another release (`p6VersionNote`):
 
 - The setup ends with a check, `check_compatibility`: P6's menus and windows open and close by themselves for about 2 minutes,
