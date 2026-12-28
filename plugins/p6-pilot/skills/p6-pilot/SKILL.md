@@ -26,8 +26,9 @@ P6 Pilot is tested on P6 24.12. On another release (`p6VersionNote`):
   `notAsExpected`.
 - Before the first command that changes a project, advise the user to try it on a copy of a project.
 
-When the user asks whether new versions of P6 Pilot come by themselves, call `chat_access` with action `status`. To switch
-automatic updates on, call it with action `auto_update`.
+P6 Pilot downloads its own new versions from its GitHub repository if the user has agreed to that; they are used after Claude was
+quit completely and opened again. When the user asks about it, call `chat_access` with action `status`. To switch it on or off,
+call it with action `auto_update` or `no_auto_update`.
 
 ## If this chat does not have them
 
