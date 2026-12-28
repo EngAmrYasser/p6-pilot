@@ -4,7 +4,8 @@
  "status": "simulated",
  "title": "Primavera P6 Professional 17",
  "seen": [
-  "Picture: the Schedule window with its one data date box. https://tensix.com/displaying-the-critical-path-of-multiple-open-projects-in-primavera-p6/"
+  "Picture: the Schedule window with its one data date box. https://tensix.com/displaying-the-critical-path-of-multiple-open-projects-in-primavera-p6/",
+  "A user's P6 17.7.0.24571, reported by P6 Pilot (28 December 2026): the Layout menu and the menu of Available Options in Columns have the items and lines of 24.12."
  ],
  "help": "https://docs.oracle.com/cd/E80668_01/client_help/en_US/",
  "changes": [

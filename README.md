@@ -59,6 +59,9 @@ In the **Code** tab of the Claude desktop app, or in a terminal with the `claude
 
 > Install the P6 Pilot plugin from github.com/EngAmrYasser/p6-pilot. Follow the steps for Claude Code in its README.
 
+Claude may answer that it cannot install a program from an author it cannot check: P6 Pilot has no digital signature. Then add it
+yourself in **Customize > Plugins**, as above.
+
 #### Steps for Claude Code
 
 1. Add the marketplace and install the plugin:
